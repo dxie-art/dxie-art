@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="hello screen reader user. lebron opening laptop. megaswarm zerg mode activated." src="https://github.com/dxie-art/dxie-art/blob/master/hardatwork.gif?raw=true" width="250%">
+<img alt="hello screen reader user. lebron opening laptop. megaswarm zerg mode activated." src="hardatwork.gif" width="250%">
