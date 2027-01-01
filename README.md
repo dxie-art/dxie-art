@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **dxie-art/dxie-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<img alt="hello screen reader user. lebron opening laptop. megaswarm zerg mode activated." src="https://github.com/dxie-art/dxie-art/blob/master/hardatwork.gif?raw=true" width="250%">
